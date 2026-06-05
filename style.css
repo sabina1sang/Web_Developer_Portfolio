@@ -493,46 +493,178 @@ section {
 .timeline-section h2 {
   font-size: 2rem;
   color: var(--primary);
-  margin-bottom: 40px;
+  margin-bottom: 50px;
+  position: relative;
+  display: inline-block;
+}
+
+.timeline-section h2::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--primary));
+  border-radius: 2px;
 }
 
 .timeline {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  align-items: center;
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 10px 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--primary), var(--accent), var(--primary));
+  transform: translateX(-50%);
+  border-radius: 2px;
 }
 
 .timeline-item {
-  background: var(--card-bg);
-  padding: 20px 30px;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-  transition: transform 0.3s;
-  width: 100%;
-  max-width: 500px;
+  position: relative;
+  width: 50%;
+  padding: 0 40px 50px 40px;
+  box-sizing: border-box;
+}
+
+.timeline-item:nth-child(odd) {
+  left: 0;
+  text-align: right;
+}
+
+.timeline-item:nth-child(even) {
+  left: 50%;
   text-align: left;
-  border-left: 4px solid var(--accent);
 }
 
-.timeline-item:hover {
-  transform: translateX(6px);
+.timeline-item:last-child {
+  padding-bottom: 0;
 }
 
-.timeline-item .date {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--primary-light);
+.timeline-marker {
+  position: absolute;
+  top: 8px;
+  width: 16px;
+  height: 16px;
+  background: var(--accent);
+  border: 3px solid var(--bg);
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px var(--primary), 0 2px 8px rgba(0,0,0,0.15);
+  z-index: 2;
 }
 
-.timeline-item h3 {
+.timeline-item:nth-child(odd) .timeline-marker {
+  right: -8px;
+}
+
+.timeline-item:nth-child(even) .timeline-marker {
+  left: -8px;
+}
+
+.timeline-content {
+  background: var(--card-bg);
+  padding: 20px 24px;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+  border: 1px solid var(--border);
+}
+
+.timeline-content::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  width: 12px;
+  height: 12px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  transform: rotate(45deg);
+}
+
+.timeline-item:nth-child(odd) .timeline-content::before {
+  right: -7px;
+  border-left: none;
+  border-bottom: none;
+}
+
+.timeline-item:nth-child(even) .timeline-content::before {
+  left: -7px;
+  border-right: none;
+  border-top: none;
+}
+
+.timeline-content:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+
+.timeline-content .date {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  padding: 3px 14px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.timeline-content h3 {
   color: var(--primary);
-  margin: 5px 0;
+  font-size: 1.15rem;
+  margin-bottom: 6px;
 }
 
-.timeline-item p {
-  color: var(--text);
-  font-size: 0.95rem;
+.timeline-content p {
+  color: var(--text-light);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .timeline::before {
+    left: 20px;
+  }
+
+  .timeline-item {
+    width: 100%;
+    padding: 0 0 40px 50px;
+    text-align: left !important;
+  }
+
+  .timeline-item:nth-child(odd),
+  .timeline-item:nth-child(even) {
+    left: 0;
+  }
+
+  .timeline-marker {
+    left: 12px !important;
+    right: auto !important;
+  }
+
+  .timeline-content::before {
+    left: -7px !important;
+    right: auto !important;
+    border-right: none !important;
+    border-top: none !important;
+    border-left: 1px solid var(--border) !important;
+    border-bottom: 1px solid var(--border) !important;
+  }
+
+  .timeline-content {
+    text-align: left;
+  }
 }
 
 /* Footer */
