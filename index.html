@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabina Sangraula | Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Sabina Sangraula — Web Developer, Full-Stack Developer, UI/UX Enthusiast">
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- AOS Animation -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">Sabina</div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#contact">Contact</a>
+        <button class="toggle-theme" id="theme-toggle">🌙</button>
+      </div>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-text" data-aos="fade-up">
+      <div class="hero-profile">
+        <img src="assets/profile.jpg" alt="Sabina Sangraula">
+      </div>
+      <h1>Sabina <span class="highlight-text">Sangraula</span></h1>
+      <p class="title"><span id="typing"></span></p>
+      <p class="subtitle">I craft responsive, user-friendly web experiences with modern technologies.</p>
+      <div class="hero-socials">
+        <a href="https://github.com/sabina1sang" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/sabina-sangraula-022aa628b" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:sabinasangraula1@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path d="M0,50 C320,100 720,0 1440,50 L1440,100 L0,100 Z" fill="var(--bg)"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about-section">
+    <div class="about-badge">About Me</div>
+    <div class="about-container" data-aos="fade-up">
+      <div class="about-photo-wrapper">
+        <div class="profile-photo">
+          <img src="assets/profile.jpg" alt="Sabina Sangraula">
+        </div>
+        <div class="about-status">
+          <span class="status-dot"></span>
+          <span>Open to opportunities</span>
+        </div>
+      </div>
+      <div class="about-info">
+        <h2>Who am I?</h2>
+        <p class="about-tagline">
+          <span class="tagline-accent">Web Developer</span> by profession, 
+          <span class="tagline-accent">creative thinker</span> by nature.
+        </p>
+        <p>
+          I'm a passionate Web Developer with a focus on building clean, responsive, and performant web applications. 
+          From front-end interfaces to back-end APIs, I love crafting digital experiences that make an impact.
+        </p>
+        <div class="personal-details">
+          <div class="detail-item">
+            <div class="detail-icon"><i class="fas fa-user"></i></div>
+            <div><strong>Name</strong><span>Sabina Sangraula</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon"><i class="fas fa-envelope"></i></div>
+            <div><strong>Email</strong><a href="mailto:sabinasangraula1@gmail.com">sabinasangraula1@gmail.com</a></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon"><i class="fas fa-map-pin"></i></div>
+            <div><strong>From</strong><span>Lalitpur, Nepal</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div><strong>College</strong><span>The British College, Kathmandu</span></div>
+          </div>
+        </div>
+        <div class="about-buttons">
+          <a href="assets/Sabina_Sangraula_Resume.pdf" class="btn" download><i class="fas fa-file-download"></i> Download CV</a>
+          <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Get in Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills-section">
+    <h2>My Skills</h2>
+    <div class="skills-grid" data-aos="fade-up">
+
+      <div class="skill-card"><h3><i class="fas fa-code"></i> Languages</h3><div class="progress"><span style="width:90%">Python</span></div><div class="progress"><span style="width:75%">Java</span></div><div class="progress"><span style="width:60%">JavaScript</span></div></div>
+      <div class="skill-card"><h3><i class="fas fa-brain"></i> ML & Tools</h3><div class="progress"><span style="width:85%">TensorFlow</span></div><div class="progress"><span style="width:80%">Scikit-learn</span></div><div class="progress"><span style="width:75%">Pandas / NumPy</span></div></div>
+      <div class="skill-card"><h3><i class="fas fa-layer-group"></i> Full-Stack</h3><div class="progress"><span style="width:85%">Django</span></div><div class="progress"><span style="width:80%">REST APIs</span></div><div class="progress"><span style="width:75%">Tailwind CSS</span></div></div>
+      <div class="skill-card"><h3><i class="fas fa-chart-bar"></i> Visualization</h3><div class="progress"><span style="width:80%">Matplotlib</span></div><div class="progress"><span style="width:75%">Seaborn</span></div><div class="progress"><span style="width:70%">OpenCV</span></div></div>
+      <div class="skill-card"><h3><i class="fas fa-check-double"></i> Evaluation</h3><div class="progress"><span style="width:85%">Confusion Matrix</span></div><div class="progress"><span style="width:80%">ROC AUC</span></div><div class="progress"><span style="width:75%">Precision-Recall</span></div></div>
+      <div class="skill-card"><h3><i class="fas fa-tools"></i> Platforms</h3><div class="progress"><span style="width:90%">Git</span></div><div class="progress"><span style="width:85%">Jupyter</span></div><div class="progress"><span style="width:80%">VS Code</span></div></div>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects-section">
+    <div class="projects-header">
+      <h2>Featured Projects</h2>
+      <p>A selection of projects that showcase my skills in web development, from full-stack applications to machine learning interfaces.</p>
+    </div>
+    <div class="projects-container">
+
+      <div class="project-card" data-aos="fade-up">
+        <div class="project-img project-img-alt project-alt-med">
+          <div class="project-img-placeholder">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <div class="project-img-overlay">
+            <a href="https://github.com/sabina1sang/MedicineFinder" target="_blank" class="overlay-link"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank" class="overlay-link"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+          <span class="project-badge">Featured</span>
+        </div>
+        <div class="project-body">
+          <h3>MedFinder — Medicine Search & Pharmacy Locator</h3>
+          <p>Django app for searching medicines and locating nearby pharmacies with real-time interactive mapping.</p>
+          <div class="project-tags">
+            <span>Django</span>
+            <span>REST APIs</span>
+            <span>Leaflet.js</span>
+            <span>Tailwind CSS</span>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/sabina1sang/MedicineFinder" target="_blank" class="btn-project"><i class="fab fa-github"></i> Source</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-aos="fade-up">
+        <div class="project-img project-img-alt project-alt-mnist">
+          <div class="project-img-placeholder">
+            <i class="fas fa-brain"></i>
+          </div>
+          <div class="project-img-overlay">
+            <a href="https://github.com/sabina1sang/AI_ML_Projects" target="_blank" class="overlay-link"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank" class="overlay-link"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>MNIST Digit Classification</h3>
+          <p>Custom neural network built from scratch with NumPy for handwritten digit recognition.</p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>NumPy</span>
+            <span>Neural Networks</span>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/sabina1sang/AI_ML_Projects" target="_blank" class="btn-project"><i class="fab fa-github"></i> Source</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-aos="fade-up">
+        <div class="project-img project-img-alt project-alt-shop">
+          <div class="project-img-placeholder">
+            <i class="fas fa-handshake"></i>
+          </div>
+          <div class="project-img-overlay">
+            <a href="https://github.com/Shivrajtimilsena/Click_And_Collect" target="_blank" class="overlay-link"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Click & Collect – Multi-Vendor Marketplace</h3>
+          <p>Web marketplace for browsing local vendor shops, placing orders, and scheduling pickups with vendor dashboards and inventory management.</p>
+          <div class="project-tags">
+            <span>Laravel 11</span>
+            <span>PHP</span>
+            <span>Oracle DB</span>
+            <span>Tailwind CSS</span>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/Shivrajtimilsena/Click_And_Collect" target="_blank" class="btn-project"><i class="fab fa-github"></i> Source</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-aos="fade-up">
+        <div class="project-img project-img-alt project-alt-code">
+          <div class="project-img-placeholder">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <div class="project-img-overlay">
+            <a href="#" target="_blank" class="overlay-link"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank" class="overlay-link"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Portfolio Website</h3>
+          <p>Fully responsive personal portfolio built with vanilla HTML, CSS & JavaScript. Features dark mode, smooth scroll animations, typing effect, and mobile-first design.</p>
+          <div class="project-tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>AOS</span>
+          </div>
+          <div class="project-footer">
+            <a href="#" target="_blank" class="btn-project"><i class="fab fa-github"></i> Source</a>
+            <a href="#" target="_blank" class="btn-project btn-project-outline"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" class="timeline-section">
+    <h2>My Journey</h2>
+    <div class="timeline" data-aos="fade-up">
+      <div class="timeline-item">
+        <span class="date">2023 - Present</span>
+        <h3>BSc (Hons) Computing</h3>
+        <p>The British College, Kathmandu</p>
+      </div>
+      <div class="timeline-item">
+        <span class="date">2022</span>
+        <h3>AI/ML Projects</h3>
+        <p>Started hands-on learning and building ML models.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <h2>Contact Me</h2>
+    <p>Let’s connect! You can reach me via email, LinkedIn, GitHub, or this form.</p>
+    <div class="contact-container" data-aos="fade-up">
+      <form action="https://formspree.io/f/your-form-id" method="POST" class="contact-form" target="_blank">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="_replyto" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <p><i class="fas fa-envelope"></i> <a href="mailto:sabinasangraula1@gmail.com">sabinasangraula1@gmail.com</a></p>
+        <p><i class="fas fa-map-pin"></i> Lalitpur, Nepal</p>
+        <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/sabina-sangraula-022aa628b" target="_blank">LinkedIn</a></p>
+        <p><i class="fab fa-github"></i> <a href="https://github.com/sabina1sang" target="_blank">GitHub</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Sabina Sangraula. All rights reserved.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
